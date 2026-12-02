@@ -27,9 +27,9 @@
 Name:		trinity-%{tde_pkg}
 Summary:	Additional artwork (themes, sound themes, ...) for TDE
 Version:	14.1.6
-Release:	1
+Release:	2
 Group:		System/GUI/Other
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
